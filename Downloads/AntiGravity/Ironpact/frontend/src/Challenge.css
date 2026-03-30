@@ -1,0 +1,181 @@
+/* Challenge card styles — matches the dark theme */
+
+/* ─── Card header ─── */
+.challenge-card .ch-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.ch-code-badge {
+  font-size: 0.78rem;
+  color: #8892a4;
+  background: #11131c;
+  border: 1px solid #2a2d3a;
+  border-radius: 999px;
+  padding: 3px 12px;
+  letter-spacing: 0.05em;
+}
+
+.ch-code-badge strong {
+  color: #a78bfa;
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
+.ch-subtitle {
+  font-size: 0.82rem;
+  color: #8892a4;
+  margin-bottom: 20px;
+}
+
+/* ─── Action buttons ─── */
+.challenge-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.ch-btn {
+  padding: 9px 18px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s, transform 0.1s;
+  border: none;
+}
+.ch-btn:hover:not(:disabled) { opacity: 0.85; }
+.ch-btn:active:not(:disabled) { transform: scale(0.97); }
+.ch-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.ch-btn.primary {
+  background: linear-gradient(135deg, #6c63ff, #38bdf8);
+  color: #fff;
+}
+
+.ch-btn.secondary {
+  background: rgba(96,165,250,0.12);
+  border: 1px solid rgba(96,165,250,0.3);
+  color: #60a5fa;
+}
+
+.ch-btn.ghost {
+  background: transparent;
+  border: 1px solid #2a2d3a;
+  color: #8892a4;
+}
+
+/* ─── Create / Join form ─── */
+.ch-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ch-input {
+  background: #11131c;
+  border: 1px solid #2a2d3a;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.ch-input:focus { border-color: #6c63ff; }
+
+.code-input {
+  font-family: monospace;
+  letter-spacing: 0.12em;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.ch-row {
+  display: flex;
+  gap: 8px;
+}
+
+.ch-error {
+  font-size: 0.83rem;
+  color: #f87171;
+  background: rgba(239,68,68,0.1);
+  border: 1px solid rgba(239,68,68,0.25);
+  border-radius: 6px;
+  padding: 7px 10px;
+}
+
+/* ─── Leaderboard ─── */
+.leaderboard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lb-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #11131c;
+  border: 1px solid #2a2d3a;
+  border-radius: 10px;
+  padding: 10px 14px;
+  transition: border-color 0.2s;
+}
+
+/* Gold — top user */
+.lb-row.lb-gold {
+  border-color: rgba(251, 191, 36, 0.4);
+  background: linear-gradient(135deg, #11131c, rgba(251,191,36,0.06));
+}
+
+/* Current user highlight */
+.lb-row.lb-me {
+  border-color: rgba(108, 99, 255, 0.45);
+  background: linear-gradient(135deg, #11131c, rgba(108,99,255,0.07));
+}
+
+/* Both gold + me */
+.lb-row.lb-gold.lb-me {
+  border-color: rgba(251, 191, 36, 0.5);
+}
+
+.lb-rank {
+  font-size: 1rem;
+  min-width: 28px;
+  text-align: center;
+  color: #8892a4;
+  font-weight: 600;
+}
+.lb-gold .lb-rank { color: #fbbf24; }
+
+.lb-name {
+  flex: 1;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lb-you-tag {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #a78bfa;
+  background: rgba(108,99,255,0.15);
+  border-radius: 999px;
+  padding: 1px 7px;
+}
+
+.lb-streak {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #fb923c;
+}
